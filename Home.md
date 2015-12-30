@@ -1,13 +1,13 @@
 # PictureToModel
 Welcome to the PictureToModel wiki!  
 PictureToModel is a system use depth camera to construct items' 3D models
-# Intrudction
+## Intrudction
 ......
-# Overview
+## Overview
 ......
-# Algorithm
+## Algorithm
 ......
-# Reference
+## Reference
 Feature Matching:  
 SURF:  
 http://opencv-python-tutroals.readthedocs.org/en/latest/py_tutorials/py_feature2d/py_surf_intro/py_surf_intro.html  
