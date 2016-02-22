@@ -18,7 +18,7 @@ https://en.wikipedia.org/wiki/RANSAC
 
 **3D Registration**:  
 Absolute orientation algorithm:（从Feature matching得到对应关系，算出两个深度图的转换关系，进行粗略拼接）  
-Horn, Berthold KP. "Closed-form solution of absolute orientation using unit quaternions." JOSA A 4.4 (1987): 629-642.  
+[Horn, Berthold KP. "Closed-form solution of absolute orientation using unit quaternions." JOSA A 4.4 (1987): 629-642](http://people.csail.mit.edu/bkph/papers/Absolute_Orientation.pdf).  
 
 Iterative Closet Point algorithm: （对应关系未知，用于进一步优化拼接）：  
 https://en.wikipedia.org/wiki/Iterative_closest_point  
