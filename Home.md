@@ -1,7 +1,7 @@
 # PictureToModel
 Welcome to the PictureToModel wiki!  
 PictureToModel is a system use depth camera to construct items' 3D models
-## Intrudction
+## Introduction
 ......
 ## Overview
 ......
